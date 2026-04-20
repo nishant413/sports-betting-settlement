@@ -232,10 +232,12 @@ curl -X POST http://localhost:8080/events `
 ```
 Processing event: E1
 Found 2 bets for event E1
+Processing bet: B2
+Bet result -> won: false, payout: 0.0
+Sending to RocketMQ: BetSettlement(betId=B2, won=false, payoutAmount=0.0)
 Processing bet: B1
 Bet result -> won: true, payout: 200.0
-Sending to RocketMQ: BetSettlement{...}
-Bet settled: B1
+Sending to RocketMQ: BetSettlement(betId=B1, won=true, payoutAmount=200.0)
 ```
 
 ---
