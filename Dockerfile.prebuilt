@@ -1,0 +1,9 @@
+# Run pre-built JAR — requires target/*.jar to exist.
+# Used when BUILD_FROM_SOURCE=false in start.sh
+# Share the JAR from target/ along with this file.
+
+FROM eclipse-temurin:17-jre
+WORKDIR /app
+COPY target/*.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "app.jar"]
